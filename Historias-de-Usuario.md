@@ -1,4 +1,4 @@
-**Historias de Usuario**
+### Historias de Usuario
 
 1. Yo como cliente quiero poder colocar compuertas lógicas para construir circuitos.
 
@@ -14,7 +14,7 @@
 
 7. Yo como cliente quiero poder guardar los circuitos digitales armados para usarlos como una nueva compuerta.
 
-**Features**
+### Features
 
 **Interfaz Gráfica:**
 4, 5.
