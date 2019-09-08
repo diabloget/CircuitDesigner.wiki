@@ -15,7 +15,7 @@ Circuit Designer
 * David Robles Vargas 2019046824
  
 ### Profesor:
-Master Isaac Ramirez.
+Isaac Ramirez.
  
 ### Cartago, CR.
 ### Fecha: Septiembre 20, 2019
