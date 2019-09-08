@@ -16,13 +16,13 @@
 
 **Features**
 
-**Interfaz Gráfica**
+**Interfaz Gráfica:**
 4, 5.
 
-**Compuertas lógicas**
+**Compuertas lógicas:**
 1, 2, 3.
 
-**Funciones extra**
+**Funciones especiales:**
 6, 7.
 
 
