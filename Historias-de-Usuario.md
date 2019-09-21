@@ -12,7 +12,9 @@
 
 6. Yo como cliente quiero ver posibles combinaciones booleanas entre las compuertas para conocer su respectivo resultado.
 
-7. Yo como cliente quiero poder guardar los circuitos digitales armados para usarlos como una nueva compuerta.
+7. Yo como cliente quiero poder guardar los circuitos digitales armados para conservarlos.
+
+8. Yo como cliente quiero poder leer los circuitos digitales armados anteriormente para usarlos en diagramas nuevos como una nueva compuerta.
 
 ### Features
 
