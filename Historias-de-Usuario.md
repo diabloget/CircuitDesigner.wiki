@@ -25,7 +25,7 @@
 1, 2, 3.
 
 **Funciones especiales:**
-6, 7.
+6, 7, 8.
 
 
 
