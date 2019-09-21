@@ -1,0 +1,2 @@
+**Breve descripción del problema:**
+La aplicación a desarrollar es una que permite la edición de diagramas lógicos construidos a partir de compuertas lógicas ofrecidas por el sistema y otras construcciones pre construidas por los usuario, de forma que se pueda arrastrar las compuertas escogidas y conectarlas con otras de nuestra preferencia, para que al final se nos muestre los resultados booleanos de nuestro circuito o diagrama lógico.
